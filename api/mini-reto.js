@@ -4,8 +4,8 @@ export default function handler(req, res) {
   // Simular error si el nombre es "error"
   if (nombre.toLowerCase() === "error") {
     return res.status(500).json({
-      error: "Simulación de fallo en /api/procesar",
-      detalle: "El nombre 'error' provoca un fallo intencional"
+      error: "Fallo en /api/mini-reto",
+      detalle: "El nombre ingresado no puede ser procesado. Por favor, escriba uno nuevo."
     });
   }
 
